@@ -1,0 +1,18 @@
+{
+  "name": "MarketPlace",
+  "short_name": "MarketPlace",
+  "description": "Mobile-first buyer and seller marketplace.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#ee4d2d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/marketplace-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
